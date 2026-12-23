@@ -96,27 +96,3 @@ h2{font:700 23px/1.24 Manrope,sans-serif;letter-spacing:-.032em}
 @media(min-width:1050px){.wrap{width:calc(100% - 100px)}.hero-inner{min-height:285px}.service-description{font-size:15px}}
 @media(min-width:1050px) and (pointer:fine){.service{padding-inline:32px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
-
-/* Atributos de atendimento em uma faixa compacta, sem avaliações ou notas. */
-.commitments{border-top:1px solid var(--line);padding-block:17px 20px;background:#fff}
-.commitments h2{font-size:19px;text-align:center;margin-bottom:13px}
-.commitment-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
-.commitment{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:7px;min-width:0;padding:2px 5px;color:var(--navy);font-weight:700;font-size:12px;line-height:1.35;text-align:center}
-.commitment+.commitment{border-left:1px solid var(--line)}
-.commitment-icon{display:block;width:29px;height:29px;flex:none;color:var(--blue)}
-.privacy-link{color:var(--muted);font-size:12px;line-height:1.5;padding:3px 8px}
-.privacy-link:hover{color:var(--blue);text-decoration:underline}
-.privacy-content{padding-block:30px;max-width:720px}
-.privacy-content h2{font-size:19px;margin-top:23px}
-.privacy-content p{margin:9px 0 15px}
-.privacy-content .action{margin-top:6px}
-@media(min-width:681px){
- .commitments{padding-block:21px 24px}
- .commitments h2{font-size:22px;margin-bottom:17px}
- .commitment{font-size:14px;gap:8px}
- .commitment-icon{width:33px;height:33px}
-}
-@media(min-width:900px) and (pointer:fine){
- .commitment-list{max-width:860px;margin-inline:auto}
- .commitment{flex-direction:row;justify-content:center;gap:10px;text-align:left}
-}

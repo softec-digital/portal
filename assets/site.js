@@ -61,5 +61,5 @@
       observer.unobserve(entry.target);
     }
   }, {threshold: 0.18});
-  document.querySelectorAll('.service, .commitment-list, .institutional-inner').forEach(el => observer.observe(el));
+  document.querySelectorAll('.service, .institutional-inner').forEach(el => observer.observe(el));
 })();
