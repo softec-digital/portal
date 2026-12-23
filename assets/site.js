@@ -18,7 +18,11 @@
         setOpen(false); button.focus();
       }
     });
-    if (window.matchMedia) window.matchMedia('(max-width:680px)').addEventListener('change', () => setOpen(false));
+    if (window.matchMedia) {
+      const query = window.matchMedia('(max-width:680px)');
+      if (query.addEventListener) query.addEventListener('change', () => setOpen(false));
+      else if (query.addListener) query.addListener(() => setOpen(false));
+    }
   }
   document.querySelectorAll('[data-current-year]').forEach(el => {
     el.textContent = String(new Date().getFullYear());
