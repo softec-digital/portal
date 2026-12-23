@@ -144,3 +144,76 @@ h2{font:700 23px/1.24 Manrope,sans-serif;letter-spacing:-.032em}
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
+
+/* Identidade Softec: azul corporativo, branco e gelo. */
+:root{--ice:#f0f6fc;--navy:#164a9e;--blue:#0866f5;--muted:#475569;--line:#dce5ef}
+body{background:#fff}
+.header{background:#fff;border-color:#e4ecf5}
+.header-inner{min-height:65px}
+.brand img{width:158px}
+.menu-toggle{border:0;background:#f0f6fc;color:var(--navy);border-radius:10px}
+.nav{background:#fff;border-color:#e4ecf5}
+.nav>a+a{border-color:#edf2f8}
+.hero{background:linear-gradient(115deg,#fff 0%,#f0f6fc 65%,#e5f0ff 100%);border:0}
+.hero-inner{min-height:185px;padding-block:25px}
+.hero h1{font-size:clamp(30px,8vw,40px);max-width:550px}
+.hero p{margin-top:11px}
+.hero-art::before{background:linear-gradient(120deg,#1361de,#3189fc 72%,#86c5ff);opacity:.88}
+.hero-art::after{opacity:.4}
+.hero-art span{opacity:.18}
+.services{background:#fff;padding-block:23px 16px}
+.service-list{margin-top:7px}
+.service{padding:13px 0;gap:12px;grid-template-columns:47px minmax(0,1fr)}
+.service-icon{width:47px}
+.service-title{font-size:15.5px}
+.service-description{font-size:14px;line-height:1.45}
+.service+.service{border-color:#e3ebf4}
+.institutional{background:#f0f6fc;border:0;padding-block:24px 25px}
+.institutional-inner{display:flex;flex-direction:column;align-items:center;text-align:center;gap:9px}
+.institutional p{color:var(--muted);font-size:14px;max-width:395px}
+.contact{display:inline-flex;justify-content:center;gap:10px;width:100%;max-width:340px;min-height:48px;margin-top:6px;padding:11px 16px;color:#fff;background:var(--blue);border:1px solid transparent;border-radius:10px;font-size:14px;font-weight:700;box-shadow:0 5px 13px #0866f522}
+.contact:hover{color:#fff;background:#0755d6;border-color:transparent}
+.contact-icon{width:24px;height:24px;background:transparent;color:currentColor;border-radius:0}
+.contact-icon i{top:2px;left:2px;width:20px;height:16px;border:1.7px solid currentColor}
+.contact-icon i::after{background:var(--blue);border-width:1.7px;bottom:-4px;width:5px;height:5px}
+.contact:hover .contact-icon i::after{background:#0755d6}
+.contact-icon i::before{left:6px;top:5px;width:2px;height:2px;box-shadow:-4px 0 currentColor,4px 0 currentColor}
+.footer{background:#fff;border:0}
+.footer-inner{padding-block:19px;gap:9px}
+.footer-brand img{width:124px}
+.footer p{font-size:11px}
+@keyframes service-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion:no-preference){
+ .observe-reveal{animation:service-in .38s ease-out both}
+}
+@media(max-width:350px){
+ .brand img{width:144px}
+ .service{grid-template-columns:42px minmax(0,1fr);gap:10px}
+ .service-icon{width:42px}
+ .service-title{font-size:15px}
+ .service-description{font-size:13px}
+}
+@media(min-width:681px){
+ .header-inner{min-height:73px}
+ .brand img{width:190px}
+ .nav,.nav.open{background:none}
+ .hero-inner{min-height:250px;padding-block:35px}
+ .hero h1{font-size:clamp(40px,5.1vw,60px)}
+ .hero p{font-size:17px}
+ .services{padding-block:27px 23px}
+ .service-title{font-size:17px}
+ .institutional{padding-block:27px 30px}
+ .institutional p{font-size:15px}
+ .footer-brand img{width:145px}
+}
+@media(min-width:900px) and (pointer:fine){
+ .service-list{margin-top:17px}
+ .service{padding:12px 18px;gap:12px}
+ .service-icon{width:68px}
+ .service-title{font-size:18px}
+}
+@media(min-width:1050px){
+ .hero-inner{min-height:285px}
+ .service-description{font-size:15px}
+}
+@media(min-width:1050px) and (pointer:fine){.service{padding-inline:32px}}

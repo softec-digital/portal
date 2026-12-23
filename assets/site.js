@@ -51,3 +51,15 @@
     el.textContent = '(' + digits.slice(2,4) + ') ' + digits.slice(4,-4) + '-' + digits.slice(-4);
   });
 })();
+
+(() => {
+  if (!('IntersectionObserver' in window) || !window.matchMedia || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add('observe-reveal');
+      observer.unobserve(entry.target);
+    }
+  }, {threshold: 0.18});
+  document.querySelectorAll('.service, .institutional-inner').forEach(el => observer.observe(el));
+})();
